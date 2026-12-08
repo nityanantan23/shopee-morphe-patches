@@ -1,4 +1,4 @@
 .local/
 build/
-**/build/
-.DS_Store
+*.apk
+*.keystore
